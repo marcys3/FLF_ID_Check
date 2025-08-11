@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E9A2A6F5D98F4725}Prefabs/Props/PersonalBelongings/Papers/Papers_Personal_Civilian_test.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

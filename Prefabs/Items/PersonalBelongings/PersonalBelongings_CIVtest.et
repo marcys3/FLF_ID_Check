@@ -1,0 +1,44 @@
+GenericEntity : "{B260126B778C842A}Prefabs/Items/PersonalBelongings/PersonalBelongings_base.et" {
+ ID "5256876839A05289"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Materials {
+    MaterialAssignClass "{66154EB21952ABCB}" {
+     SourceMaterial "Notebook_01_Personal_Base_US_MLOD"
+     AssignedMaterial "{5931B49C9E74A782}Assets/Items/Identity/Belongings_Personal/Data/Notebook_01_Personal_Base_FIA_MLOD.emat"
+    }
+    MaterialAssignClass "{66154EB21952ABD0}" {
+     SourceMaterial "Personal_Belongings_Generic_Book_US"
+     AssignedMaterial "{1D957484FE7E13A9}Assets/Items/Identity/Belongings_Personal/Data/Personal_Belongings_Generic_Book_FIA.emat"
+    }
+   }
+  }
+  SCR_IdentityInventoryItemComponent "{5EF0BA9A1F1072AB}" {
+   Attributes SCR_IdentityItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemAnimationAttributes ItemAnimationAttributes "{5DFEB227BF972143}" {
+     AllowInspection 1
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{5E0282EAD947229C}" {
+      CameraDistanceToItem 0.2
+      CameraOffset 0.03 0 0
+      PreviewPrefab "{E7FF723379730BD5}Prefabs/Items/PersonalBelongings/PersonalBelongings_CIV.et"
+     }
+    }
+   }
+  }
+ }
+ coords 124.261 1 136.13
+ {
+  GenericEntity : "{3D94E03BADCAED6F}Prefabs/Props/PersonalBelongings/Photos/Pictures_Personal_Single_FIA_02.et" {
+   ID "66154EB21952ABC3"
+   coords 0.052 0.005 0.024
+   angleY -171.543
+  }
+  GenericEntity : "{F0A6370C7F04CEDF}Prefabs/Props/PersonalBelongings/Papers/Papers_Personal_Civilian.et" {
+   ID "66154EB21952ABC2"
+   coords 0.008 0 0.002
+   scale 0.6
+  }
+ }
+}

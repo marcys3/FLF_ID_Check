@@ -1,0 +1,13 @@
+GenericEntity : "{990FAC99F819FB3D}Prefabs/Props/PersonalBelongings/Papers/Papers_Personal_base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Materials {
+    MaterialAssignClass "{66154EB26EEC499A}" {
+     SourceMaterial "Personal_Belongings_Generic_PhotosPapers_US"
+     AssignedMaterial "{54419A0B61C2A3DB}Assets/Items/Identity/Belongings_Personal/Data/Personal_Belongings_Generic_PhotosPapers_FIA.emat"
+    }
+   }
+  }
+ }
+}

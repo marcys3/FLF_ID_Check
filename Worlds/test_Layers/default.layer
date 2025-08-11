@@ -1,0 +1,22 @@
+GenericEntity : "{71E61EAC91E29C50}Prefabs/Items/PersonalBelongings/PersonalBelongings_CIVtest.et" {
+ coords 129.126 1 130.001
+}
+SCR_ChimeraCharacter : "{8C7093AF368F496A}Prefabs/Characters/Factions/CIV/GenericCivilians/Character_CIV_CottonShirt_1.et" {
+ components {
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    FLF_CivilIDAction "{6616141BD4C501EF}" {
+     ParentContextList {
+      "Chest"
+     }
+     UIInfo UIInfo "{6616141BD793CC9F}" {
+      Name "Check ID"
+      Description "Check ID"
+     }
+     ActionTitle "Check ID"
+    }
+   }
+  }
+ }
+ coords 129.347 1 128.949
+}
